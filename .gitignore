@@ -1,0 +1,42 @@
+# --- Heavy raw data (do NOT push to GitHub) ---
+Data/
+TU_*/
+TU_*.zip
+Manutan*/
+Manutan*.zip
+Rexel*/
+Rexel*.zip
+Isero*/
+Isero*.zip
+Techdata*/
+Techdata*.zip
+files\ anoniem*/
+files\ anoniem*.zip
+*.parquet
+*.xlsx
+*.xlsb
+*.zip
+
+# Generated cleaning output (regenerate from SQL)
+data_clean/
+
+# Python venv & caches
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+
+# Local editor / OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Other notebooks / scripts not part of this PR
+new\ folder/
+sql_feed_data_for_models.ipynb
+import_txt_feeds_to_sql.py
+convert_xml_to_csv.py
+files_anoniem_missing_value_analysis.ipynb
+upsell_sbert/
+requirements_upsell_sbert.txt
